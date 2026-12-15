@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DriverDeck — Controle Financeiro para Motoristas</title>
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <style>
+      :root {
+        --bg: #141923;
+        --card: #1b2230;
+        --border: #2a3447;
+        --primary: #0f6d9e;
+        --accent: #33ccff;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 40px 20px 64px;
+      }
+      .hero {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 24px;
+        padding: 32px 24px;
+        text-align: center;
+      }
+      .hero img {
+        width: 96px;
+        height: 96px;
+        border-radius: 22px;
+        display: block;
+        margin: 0 auto 16px;
+      }
+      h1 {
+        margin: 0 0 8px;
+        font-size: 2rem;
+        letter-spacing: -0.02em;
+      }
+      .subtitle {
+        color: var(--muted);
+        margin: 0 auto 24px;
+        max-width: 540px;
+      }
+      .badges {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+      .btn {
+        display: inline-block;
+        padding: 12px 18px;
+        border-radius: 12px;
+        font-weight: 700;
+        font-size: 0.92rem;
+        text-decoration: none;
+        color: #fff;
+        background: var(--primary);
+      }
+      .btn-outline {
+        background: transparent;
+        border: 1px solid var(--border);
+        color: var(--accent);
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 14px;
+        margin-top: 24px;
+      }
+      .card {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 18px;
+      }
+      .card h2 {
+        margin: 0 0 6px;
+        font-size: 1.05rem;
+        color: var(--accent);
+      }
+      .card p {
+        margin: 0;
+        font-size: 0.92rem;
+        color: var(--muted);
+      }
+      footer {
+        margin-top: 32px;
+        text-align: center;
+        font-size: 0.85rem;
+        color: var(--muted);
+      }
+      footer a { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <section class="hero">
+        <img src="./logo.png" alt="Logo DriverDeck" />
+        <h1>DriverDeck</h1>
+        <p class="subtitle">
+          Controle financeiro offline, gestão de combustível, manutenção e lucro real feito para motoristas de aplicativo e entregadores.
+        </p>
+        <div class="badges">
+          <a class="btn" href="./privacidade.html">Política de Privacidade</a>
+          <a class="btn btn-outline" href="./termos.html">Termos de Serviço</a>
+        </div>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h2>Lucro Operacional e Líquido</h2>
+          <p>Acompanhe Faturamento Bruto, combustível consumido, gastos de rua, custos fixos e reservas de manutenção com clareza.</p>
+        </article>
+        <article class="card">
+          <h2>100% Offline e Privado</h2>
+          <p>Seus dados ficam salvos no seu próprio aparelho, com backup opcional criptografado na pasta oculta do seu Google Drive.</p>
+        </article>
+        <article class="card">
+          <h2>Simulador e Multi-Veículo</h2>
+          <p>Calcule seu piso ideal por km e por hora, simule corridas particulares e gerencie carro, moto ou bicicleta separados.</p>
+        </article>
+      </section>
+
+      <footer>
+        <p>
+          Contato e suporte: <a href="mailto:driverdeck.app@gmail.com">driverdeck.app@gmail.com</a>
+        </p>
+        <p>
+          <a href="./privacidade.html">Política de Privacidade</a> •
+          <a href="./termos.html">Termos de Serviço</a>
+        </p>
+      </footer>
+    </main>
+  </body>
+</html>

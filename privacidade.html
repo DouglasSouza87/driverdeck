@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Política de Privacidade — DriverDeck</title>
+    <link rel="icon" type="image/png" href="./logo.png" />
+    <style>
+      :root {
+        --bg: #141923;
+        --card: #1b2230;
+        --border: #2a3447;
+        --accent: #33ccff;
+        --text: #f4f4f5;
+        --muted: #a1a1aa;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.65;
+      }
+      .wrap {
+        max-width: 780px;
+        margin: 0 auto;
+        padding: 32px 20px 64px;
+      }
+      .topbar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 20px;
+      }
+      .topbar a {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.92rem;
+      }
+      article {
+        background: var(--card);
+        border: 1px solid var(--border);
+        border-radius: 22px;
+        padding: 28px 24px;
+      }
+      h1 { margin-top: 0; font-size: 1.7rem; }
+      h2 { margin-top: 26px; font-size: 1.15rem; color: var(--accent); }
+      h3 { margin-top: 18px; font-size: 1rem; color: #fff; }
+      p, li { color: #e4e4e7; font-size: 0.96rem; }
+      .meta { color: var(--muted); font-size: 0.9rem; }
+      code {
+        background: #10151e;
+        padding: 2px 6px;
+        border-radius: 6px;
+        color: var(--accent);
+        font-size: 0.88rem;
+      }
+      a { color: var(--accent); }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <div class="topbar">
+        <a href="./index.html">&larr; DriverDeck</a>
+        <a href="./termos.html">Termos de Serviço</a>
+      </div>
+
+      <article>
+        <h1>Política de Privacidade — DriverDeck</h1>
+        <p class="meta">
+          <strong>Última atualização:</strong> Dezembro de 2026<br />
+          <strong>Aplicativo:</strong> DriverDeck (Controle para Motoristas)<br />
+          <strong>Contato oficial / Suporte (LGPD):</strong> <a href="mailto:driverdeck.app@gmail.com">driverdeck.app@gmail.com</a>
+        </p>
+
+        <h2>1. Resumo direto ao motorista</h2>
+        <p>
+          O <strong>DriverDeck</strong> foi desenvolvido com foco em privacidade e funcionamento <strong>100% offline</strong>.
+          <strong>Nós não mantemos servidores próprios</strong>, não criamos conta obrigatória, não vendemos seus dados e não exibimos anúncios rastreadores.
+        </p>
+
+        <h2>2. Quais dados são armazenados e onde ficam</h2>
+        <p>Todos os registros financeiros e operacionais que você insere no aplicativo ficam <strong>armazenados exclusivamente no próprio aparelho</strong> (banco de dados local do aplicativo), incluindo:</p>
+        <ul>
+          <li>Turnos trabalhados, horários, pausas e quilometragem do odômetro;</li>
+          <li>Faturamentos por aplicativo/fonte (ex.: Uber, 99, particular), abastecimentos e despesas;</li>
+          <li>Dados do veículo, metas, custos fixos e lembretes de manutenção/documentos;</li>
+          <li>Fotos de comprovantes anexadas voluntariamente por você;</li>
+          <li>Histórico de logs técnicos locais (diagnóstico sem valores financeiros sensíveis, caso você decida exportar para suporte).</li>
+        </ul>
+
+        <h2>3. Recursos opcionais que acessam serviços externos</h2>
+        <h3>3.1 Backup opcional no Google Drive e Android Auto Backup</h3>
+        <p>Caso você escolha conectar sua conta Google em <strong>Ajustes &rarr; Backup e Google Drive</strong>:</p>
+        <ul>
+          <li>O aplicativo solicita <strong>exclusivamente</strong> o escopo restrito <code>https://www.googleapis.com/auth/drive.appdata</code> e seu endereço de e-mail para exibição na tela de backup;</li>
+          <li>Com esse escopo, o <strong>DriverDeck consegue ler e gravar apenas arquivos criados por ele mesmo dentro de uma pasta oculta (<code>appDataFolder</code>)</strong> — o app <strong>não</strong> tem acesso aos seus outros arquivos, fotos ou pastas do Google Drive;</li>
+          <li>Além disso, o sistema operacional Android pode incluir a cópia de segurança local no recurso nativo <strong>Android Auto Backup</strong> da sua própria conta Google (caso esteja ativado nas configurações do seu celular);</li>
+          <li>Você pode desconectar sua conta ou apagar todos os arquivos de backup a qualquer momento.</li>
+        </ul>
+
+        <h3>3.2 Leitura de cupons e prints (OCR no dispositivo)</h3>
+        <p>A leitura de comprovantes de abastecimento, gastos ou prints de ganhos utiliza o <strong>Google ML Kit</strong> rodando <strong>diretamente no seu celular</strong>. As imagens selecionadas não são enviadas para nossos servidores.</p>
+
+        <h3>3.3 Feedback e exportações voluntárias</h3>
+        <p>Ao usar funções como <strong>Enviar feedback</strong>, <strong>Compartilhar resumo</strong> ou <strong>Exportar backup/PDF</strong>, é você quem escolhe enviar o conteúdo para o aplicativo desejado (como seu app de e-mail para <code>driverdeck.app@gmail.com</code>, WhatsApp ou gerenciador de arquivos).</p>
+
+        <h2>4. Permissões do Android utilizadas (e por quê)</h2>
+        <ul>
+          <li><strong>Notificações (<code>POST_NOTIFICATIONS</code>):</strong> exibir lembretes locais e manter o aviso de turno aberto/em pausa visível enquanto você trabalha (somente se ativado).</li>
+          <li><strong>Bluetooth (<code>BLUETOOTH_CONNECT</code>, opcional):</strong> detectar conexão com o som/multimídia do carro para lembrar de iniciar ou fechar o turno (somente se ativado pelo usuário).</li>
+          <li><strong>Inicialização (<code>RECEIVE_BOOT_COMPLETED</code>):</strong> reagendar lembretes locais e monitorar Bluetooth caso você tenha ativado esses recursos.</li>
+          <li><strong>Internet (<code>INTERNET</code>):</strong> usada exclusivamente quando você conecta/envia backups para sua própria pasta do Google Drive (ou quando verifica atualizações fora da Play Store na versão de distribuição direta).</li>
+        </ul>
+        <p>O aplicativo <strong>não coleta localização GPS em segundo plano</strong>, <strong>não lê SMS</strong>, <strong>não acessa sua agenda de contatos</strong> e <strong>não coleta dados bancários automaticamente</strong>.</p>
+
+        <h2>5. Como apagar todos os seus dados</h2>
+        <ol>
+          <li><strong>Dados locais e nuvem pelo aplicativo:</strong> acesse <strong>Ajustes (ícone de engrenagem) &rarr; Privacidade e exclusão de dados &rarr; Apagar todos os meus dados</strong> (você também pode marcar a opção para apagar as cópias do Google Drive e desconectar sua conta Google na mesma tela).</li>
+          <li><strong>Pelas configurações do Google:</strong> você também pode remover o acesso do aplicativo a qualquer momento nas configurações de segurança da sua Conta Google ou desinstalar o app do aparelho.</li>
+        </ol>
+
+        <h2>6. Alterações nesta Política e Contato</h2>
+        <p>Se novas funcionalidades exigirem atualização desta Política de Privacidade, a nova versão será publicada nesta página com a data revisada no topo.</p>
+        <p>Em caso de dúvidas sobre privacidade, direitos da LGPD ou suporte técnico, escreva para: <a href="mailto:driverdeck.app@gmail.com"><strong>driverdeck.app@gmail.com</strong></a></p>
+      </article>
+    </main>
+  </body>
+</html>
